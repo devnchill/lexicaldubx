@@ -15,7 +15,7 @@
       devShells.${system}.default = pkgs.mkShell {
         packages = with pkgs; [
           zlib
-          python314
+          python312
         ];
         shellHook = ''
           export LD_LIBRARY_PATH="${
