@@ -224,3 +224,5 @@ __marimo__/
 
 # nix 
 .direnv
+
+segments.json
